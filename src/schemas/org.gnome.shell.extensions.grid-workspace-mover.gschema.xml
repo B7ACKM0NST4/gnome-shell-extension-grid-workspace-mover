@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.grid-workspace-mover.modifier">
+    <value nick="none" value="0"/>
+    <value nick="ctrl" value="1"/>
+    <value nick="alt" value="2"/>
+    <value nick="shift" value="3"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.grid-workspace-mover"
+          path="/org/gnome/shell/extensions/grid-workspace-mover/">
+    <key name="drag-modifier" enum="org.gnome.shell.extensions.grid-workspace-mover.modifier">
+      <default>'none'</default>
+      <summary>Key that must be held down to drag</summary>
+    </key>
+    <key name="drag-opacity" type="i">
+      <range min="20" max="100"/>
+      <default>70</default>
+      <summary>Opacity of the dragged workspace in percent</summary>
+    </key>
+    <key name="animation-duration" type="i">
+      <range min="0" max="500"/>
+      <default>150</default>
+      <summary>Duration of the slide animation in milliseconds, 0 = off</summary>
+    </key>
+    <key name="escape-closes-overview" type="b">
+      <default>false</default>
+      <summary>Esc closes the app grid immediately, skipping the window view</summary>
+    </key>
+  </schema>
+</schemalist>

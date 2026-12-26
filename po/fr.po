@@ -1,0 +1,120 @@
+# French translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "None"
+msgstr "Aucune"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Maj"
+
+msgid "Dragging"
+msgstr "Glisser"
+
+msgid "Modifier key"
+msgstr "Touche de modification"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Le glisser ne fonctionne que si cette touche est maintenue enfoncée"
+
+msgid "Appearance"
+msgstr "Apparence"
+
+msgid "Opacity while dragging"
+msgstr "Opacité pendant le glisser"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Plus la valeur est basse, plus l’espace de travail glissé est transparent"
+
+msgid "Animation duration"
+msgstr "Durée de l’animation"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Temps que mettent les espaces de travail à glisser à leur place"
+
+msgid "Off"
+msgstr "Désactivée"
+
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+msgid "Esc closes the overview immediately"
+msgstr "Échap ferme immédiatement la vue d’ensemble"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Ignore la vue des fenêtres lors de la fermeture de la grille d’applications"
+
+msgid "Management"
+msgstr "Gestion"
+
+msgid "Export settings"
+msgstr "Exporter les paramètres"
+
+msgid "Save all values to a file"
+msgstr "Enregistrer toutes les valeurs dans un fichier"
+
+msgid "Export…"
+msgstr "Exporter…"
+
+msgid "Import settings"
+msgstr "Importer les paramètres"
+
+msgid "Replaces the current values"
+msgstr "Remplace les valeurs actuelles"
+
+msgid "Import…"
+msgstr "Importer…"
+
+msgid "Reset to defaults"
+msgstr "Rétablir les valeurs par défaut"
+
+msgid "Reset…"
+msgstr "Réinitialiser…"
+
+msgid "Settings exported"
+msgstr "Paramètres exportés"
+
+msgid "JSON files"
+msgstr "Fichiers JSON"
+
+msgid "Settings imported"
+msgstr "Paramètres importés"
+
+msgid "Reset settings?"
+msgstr "Réinitialiser les paramètres ?"
+
+msgid "All values will be set to their defaults."
+msgstr "Toutes les valeurs seront remises à leur valeur par défaut."
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Defaults restored"
+msgstr "Valeurs par défaut rétablies"
+
+msgid "The file does not contain valid JSON."
+msgstr "Le fichier ne contient pas de JSON valide."
+
+msgid "The file does not belong to this extension."
+msgstr "Le fichier n’appartient pas à cette extension."
+
+msgid "Unknown setting: %s"
+msgstr "Paramètre inconnu : %s"
+
+msgid "Invalid value for %s"
+msgstr "Valeur non valide pour %s"

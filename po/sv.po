@@ -1,0 +1,120 @@
+# Swedish translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Skift"
+
+msgid "Dragging"
+msgstr "Dra"
+
+msgid "Modifier key"
+msgstr "Modifierartangent"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Det går bara att dra medan denna tangent hålls nedtryckt"
+
+msgid "Appearance"
+msgstr "Utseende"
+
+msgid "Opacity while dragging"
+msgstr "Opacitet vid dragning"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Ju lägre värde, desto genomskinligare blir den dragna arbetsytan"
+
+msgid "Animation duration"
+msgstr "Animationslängd"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Så lång tid tar det för arbetsytorna att glida på plats"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "Overview"
+msgstr "Översikt"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc stänger översikten direkt"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Hoppar över fönstervyn när programrutnätet stängs"
+
+msgid "Management"
+msgstr "Hantering"
+
+msgid "Export settings"
+msgstr "Exportera inställningar"
+
+msgid "Save all values to a file"
+msgstr "Spara alla värden i en fil"
+
+msgid "Export…"
+msgstr "Exportera…"
+
+msgid "Import settings"
+msgstr "Importera inställningar"
+
+msgid "Replaces the current values"
+msgstr "Ersätter de aktuella värdena"
+
+msgid "Import…"
+msgstr "Importera…"
+
+msgid "Reset to defaults"
+msgstr "Återställ till standardvärden"
+
+msgid "Reset…"
+msgstr "Återställ…"
+
+msgid "Settings exported"
+msgstr "Inställningar exporterade"
+
+msgid "JSON files"
+msgstr "JSON-filer"
+
+msgid "Settings imported"
+msgstr "Inställningar importerade"
+
+msgid "Reset settings?"
+msgstr "Återställ inställningar?"
+
+msgid "All values will be set to their defaults."
+msgstr "Alla värden återställs till standard."
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Defaults restored"
+msgstr "Standardvärden återställda"
+
+msgid "The file does not contain valid JSON."
+msgstr "Filen innehåller ingen giltig JSON."
+
+msgid "The file does not belong to this extension."
+msgstr "Filen hör inte till detta tillägg."
+
+msgid "Unknown setting: %s"
+msgstr "Okänd inställning: %s"
+
+msgid "Invalid value for %s"
+msgstr "Ogiltigt värde för %s"

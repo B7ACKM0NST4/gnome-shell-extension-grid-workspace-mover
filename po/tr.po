@@ -1,0 +1,120 @@
+# Turkish translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Sürükleme"
+
+msgid "Modifier key"
+msgstr "Değiştirici tuş"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Sürükleme yalnızca bu tuş basılı tutulurken çalışır"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Opacity while dragging"
+msgstr "Sürüklerken opaklık"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Değer ne kadar düşükse sürüklenen çalışma alanı o kadar saydam olur"
+
+msgid "Animation duration"
+msgstr "Animasyon süresi"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Çalışma alanlarının yerine kayması bu kadar sürer"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Overview"
+msgstr "Genel Bakış"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc genel bakışı hemen kapatır"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Uygulama ızgarası kapatılırken pencere görünümünü atlar"
+
+msgid "Management"
+msgstr "Yönetim"
+
+msgid "Export settings"
+msgstr "Ayarları dışa aktar"
+
+msgid "Save all values to a file"
+msgstr "Tüm değerleri bir dosyaya kaydet"
+
+msgid "Export…"
+msgstr "Dışa aktar…"
+
+msgid "Import settings"
+msgstr "Ayarları içe aktar"
+
+msgid "Replaces the current values"
+msgstr "Geçerli değerlerin yerini alır"
+
+msgid "Import…"
+msgstr "İçe aktar…"
+
+msgid "Reset to defaults"
+msgstr "Varsayılanlara sıfırla"
+
+msgid "Reset…"
+msgstr "Sıfırla…"
+
+msgid "Settings exported"
+msgstr "Ayarlar dışa aktarıldı"
+
+msgid "JSON files"
+msgstr "JSON dosyaları"
+
+msgid "Settings imported"
+msgstr "Ayarlar içe aktarıldı"
+
+msgid "Reset settings?"
+msgstr "Ayarlar sıfırlansın mı?"
+
+msgid "All values will be set to their defaults."
+msgstr "Tüm değerler varsayılanlarına döndürülecek."
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Defaults restored"
+msgstr "Varsayılanlar geri yüklendi"
+
+msgid "The file does not contain valid JSON."
+msgstr "Dosya geçerli JSON içermiyor."
+
+msgid "The file does not belong to this extension."
+msgstr "Dosya bu uzantıya ait değil."
+
+msgid "Unknown setting: %s"
+msgstr "Bilinmeyen ayar: %s"
+
+msgid "Invalid value for %s"
+msgstr "%s için geçersiz değer"

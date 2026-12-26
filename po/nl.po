@@ -1,0 +1,120 @@
+# Dutch translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Slepen"
+
+msgid "Modifier key"
+msgstr "Modificatietoets"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Slepen werkt alleen zolang deze toets ingedrukt is"
+
+msgid "Appearance"
+msgstr "Uiterlijk"
+
+msgid "Opacity while dragging"
+msgstr "Doorzichtigheid tijdens slepen"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Hoe lager de waarde, hoe doorzichtiger het gesleepte werkblad"
+
+msgid "Animation duration"
+msgstr "Animatieduur"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Zo lang duurt het voordat de werkbladen op hun plaats schuiven"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc sluit het overzicht meteen"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Slaat de vensterweergave over bij het sluiten van het app-raster"
+
+msgid "Management"
+msgstr "Beheer"
+
+msgid "Export settings"
+msgstr "Instellingen exporteren"
+
+msgid "Save all values to a file"
+msgstr "Alle waarden in een bestand opslaan"
+
+msgid "Export…"
+msgstr "Exporteren…"
+
+msgid "Import settings"
+msgstr "Instellingen importeren"
+
+msgid "Replaces the current values"
+msgstr "Vervangt de huidige waarden"
+
+msgid "Import…"
+msgstr "Importeren…"
+
+msgid "Reset to defaults"
+msgstr "Standaardwaarden herstellen"
+
+msgid "Reset…"
+msgstr "Herstellen…"
+
+msgid "Settings exported"
+msgstr "Instellingen geëxporteerd"
+
+msgid "JSON files"
+msgstr "JSON-bestanden"
+
+msgid "Settings imported"
+msgstr "Instellingen geïmporteerd"
+
+msgid "Reset settings?"
+msgstr "Instellingen herstellen?"
+
+msgid "All values will be set to their defaults."
+msgstr "Alle waarden worden teruggezet naar de standaardwaarden."
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Reset"
+msgstr "Herstellen"
+
+msgid "Defaults restored"
+msgstr "Standaardwaarden hersteld"
+
+msgid "The file does not contain valid JSON."
+msgstr "Het bestand bevat geen geldige JSON."
+
+msgid "The file does not belong to this extension."
+msgstr "Het bestand hoort niet bij deze extensie."
+
+msgid "Unknown setting: %s"
+msgstr "Onbekende instelling: %s"
+
+msgid "Invalid value for %s"
+msgstr "Ongeldige waarde voor %s"

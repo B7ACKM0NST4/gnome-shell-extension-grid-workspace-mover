@@ -1,0 +1,118 @@
+# Vorlage für Übersetzungen von „Grid Workspace Mover“.
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "None"
+msgstr ""
+
+msgid "Ctrl"
+msgstr ""
+
+msgid "Alt"
+msgstr ""
+
+msgid "Shift"
+msgstr ""
+
+msgid "Dragging"
+msgstr ""
+
+msgid "Modifier key"
+msgstr ""
+
+msgid "Dragging only works while this key is held down"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Opacity while dragging"
+msgstr ""
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr ""
+
+msgid "Animation duration"
+msgstr ""
+
+msgid "How long the workspaces take to slide into place"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Esc closes the overview immediately"
+msgstr ""
+
+msgid "Skips the window view when closing the app grid"
+msgstr ""
+
+msgid "Management"
+msgstr ""
+
+msgid "Export settings"
+msgstr ""
+
+msgid "Save all values to a file"
+msgstr ""
+
+msgid "Export…"
+msgstr ""
+
+msgid "Import settings"
+msgstr ""
+
+msgid "Replaces the current values"
+msgstr ""
+
+msgid "Import…"
+msgstr ""
+
+msgid "Reset to defaults"
+msgstr ""
+
+msgid "Reset…"
+msgstr ""
+
+msgid "Settings exported"
+msgstr ""
+
+msgid "JSON files"
+msgstr ""
+
+msgid "Settings imported"
+msgstr ""
+
+msgid "Reset settings?"
+msgstr ""
+
+msgid "All values will be set to their defaults."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Defaults restored"
+msgstr ""
+
+msgid "The file does not contain valid JSON."
+msgstr ""
+
+msgid "The file does not belong to this extension."
+msgstr ""
+
+msgid "Unknown setting: %s"
+msgstr ""
+
+msgid "Invalid value for %s"
+msgstr ""

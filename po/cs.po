@@ -1,0 +1,120 @@
+# Czech translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "None"
+msgstr "Žádná"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Přetahování"
+
+msgid "Modifier key"
+msgstr "Modifikační klávesa"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Přetahovat lze jen při stisknuté této klávese"
+
+msgid "Appearance"
+msgstr "Vzhled"
+
+msgid "Opacity while dragging"
+msgstr "Krytí při přetahování"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Čím nižší hodnota, tím průhlednější je přetahovaná pracovní plocha"
+
+msgid "Animation duration"
+msgstr "Délka animace"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Jak dlouho se pracovní plochy přesouvají na své místo"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Overview"
+msgstr "Přehled"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc okamžitě zavře přehled"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Při zavírání mřížky aplikací přeskočí zobrazení oken"
+
+msgid "Management"
+msgstr "Správa"
+
+msgid "Export settings"
+msgstr "Exportovat nastavení"
+
+msgid "Save all values to a file"
+msgstr "Uložit všechny hodnoty do souboru"
+
+msgid "Export…"
+msgstr "Exportovat…"
+
+msgid "Import settings"
+msgstr "Importovat nastavení"
+
+msgid "Replaces the current values"
+msgstr "Nahradí současné hodnoty"
+
+msgid "Import…"
+msgstr "Importovat…"
+
+msgid "Reset to defaults"
+msgstr "Obnovit výchozí hodnoty"
+
+msgid "Reset…"
+msgstr "Obnovit…"
+
+msgid "Settings exported"
+msgstr "Nastavení exportováno"
+
+msgid "JSON files"
+msgstr "Soubory JSON"
+
+msgid "Settings imported"
+msgstr "Nastavení importováno"
+
+msgid "Reset settings?"
+msgstr "Obnovit nastavení?"
+
+msgid "All values will be set to their defaults."
+msgstr "Všechny hodnoty budou nastaveny na výchozí."
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Reset"
+msgstr "Obnovit"
+
+msgid "Defaults restored"
+msgstr "Výchozí hodnoty obnoveny"
+
+msgid "The file does not contain valid JSON."
+msgstr "Soubor neobsahuje platný JSON."
+
+msgid "The file does not belong to this extension."
+msgstr "Soubor nepatří k tomuto rozšíření."
+
+msgid "Unknown setting: %s"
+msgstr "Neznámé nastavení: %s"
+
+msgid "Invalid value for %s"
+msgstr "Neplatná hodnota pro %s"

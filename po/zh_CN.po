@@ -1,0 +1,120 @@
+# Chinese (simplified) translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "None"
+msgstr "无"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "拖动"
+
+msgid "Modifier key"
+msgstr "修饰键"
+
+msgid "Dragging only works while this key is held down"
+msgstr "仅在按住此键时才能拖动"
+
+msgid "Appearance"
+msgstr "外观"
+
+msgid "Opacity while dragging"
+msgstr "拖动时的不透明度"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "数值越小，拖动中的工作区越透明"
+
+msgid "Animation duration"
+msgstr "动画时长"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "工作区滑动到位所需的时间"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Overview"
+msgstr "概览"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc 立即关闭概览"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "关闭应用网格时跳过窗口视图"
+
+msgid "Management"
+msgstr "管理"
+
+msgid "Export settings"
+msgstr "导出设置"
+
+msgid "Save all values to a file"
+msgstr "将所有值保存到文件"
+
+msgid "Export…"
+msgstr "导出…"
+
+msgid "Import settings"
+msgstr "导入设置"
+
+msgid "Replaces the current values"
+msgstr "替换当前值"
+
+msgid "Import…"
+msgstr "导入…"
+
+msgid "Reset to defaults"
+msgstr "恢复默认值"
+
+msgid "Reset…"
+msgstr "重置…"
+
+msgid "Settings exported"
+msgstr "设置已导出"
+
+msgid "JSON files"
+msgstr "JSON 文件"
+
+msgid "Settings imported"
+msgstr "设置已导入"
+
+msgid "Reset settings?"
+msgstr "重置设置？"
+
+msgid "All values will be set to their defaults."
+msgstr "所有值都将恢复为默认值。"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Defaults restored"
+msgstr "已恢复默认值"
+
+msgid "The file does not contain valid JSON."
+msgstr "文件不包含有效的 JSON。"
+
+msgid "The file does not belong to this extension."
+msgstr "该文件不属于此扩展。"
+
+msgid "Unknown setting: %s"
+msgstr "未知设置：%s"
+
+msgid "Invalid value for %s"
+msgstr "%s 的值无效"

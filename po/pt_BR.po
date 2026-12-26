@@ -1,0 +1,120 @@
+# Brazilian Portuguese translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "None"
+msgstr "Nenhuma"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Arrastar"
+
+msgid "Modifier key"
+msgstr "Tecla modificadora"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Só é possível arrastar enquanto esta tecla estiver pressionada"
+
+msgid "Appearance"
+msgstr "Aparência"
+
+msgid "Opacity while dragging"
+msgstr "Opacidade ao arrastar"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Quanto menor o valor, mais transparente fica o espaço de trabalho arrastado"
+
+msgid "Animation duration"
+msgstr "Duração da animação"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Tempo que os espaços de trabalho levam para deslizar até o lugar"
+
+msgid "Off"
+msgstr "Desligada"
+
+msgid "Overview"
+msgstr "Panorama"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc fecha o panorama imediatamente"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Pula a visão de janelas ao fechar a grade de aplicativos"
+
+msgid "Management"
+msgstr "Gerenciamento"
+
+msgid "Export settings"
+msgstr "Exportar configurações"
+
+msgid "Save all values to a file"
+msgstr "Salvar todos os valores em um arquivo"
+
+msgid "Export…"
+msgstr "Exportar…"
+
+msgid "Import settings"
+msgstr "Importar configurações"
+
+msgid "Replaces the current values"
+msgstr "Substitui os valores atuais"
+
+msgid "Import…"
+msgstr "Importar…"
+
+msgid "Reset to defaults"
+msgstr "Restaurar padrões"
+
+msgid "Reset…"
+msgstr "Restaurar…"
+
+msgid "Settings exported"
+msgstr "Configurações exportadas"
+
+msgid "JSON files"
+msgstr "Arquivos JSON"
+
+msgid "Settings imported"
+msgstr "Configurações importadas"
+
+msgid "Reset settings?"
+msgstr "Restaurar as configurações?"
+
+msgid "All values will be set to their defaults."
+msgstr "Todos os valores voltarão ao padrão."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Reset"
+msgstr "Restaurar"
+
+msgid "Defaults restored"
+msgstr "Padrões restaurados"
+
+msgid "The file does not contain valid JSON."
+msgstr "O arquivo não contém JSON válido."
+
+msgid "The file does not belong to this extension."
+msgstr "O arquivo não pertence a esta extensão."
+
+msgid "Unknown setting: %s"
+msgstr "Configuração desconhecida: %s"
+
+msgid "Invalid value for %s"
+msgstr "Valor inválido para %s"

@@ -1,0 +1,120 @@
+# Japanese translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "ドラッグ"
+
+msgid "Modifier key"
+msgstr "修飾キー"
+
+msgid "Dragging only works while this key is held down"
+msgstr "このキーを押している間だけドラッグできます"
+
+msgid "Appearance"
+msgstr "外観"
+
+msgid "Opacity while dragging"
+msgstr "ドラッグ中の不透明度"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "値が小さいほど、ドラッグ中のワークスペースが透明になります"
+
+msgid "Animation duration"
+msgstr "アニメーションの長さ"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "ワークスペースが所定の位置まで移動する時間"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "Overview"
+msgstr "アクティビティ画面"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc でアクティビティ画面をすぐに閉じる"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "アプリグリッドを閉じるときにウィンドウ表示を省略します"
+
+msgid "Management"
+msgstr "管理"
+
+msgid "Export settings"
+msgstr "設定をエクスポート"
+
+msgid "Save all values to a file"
+msgstr "すべての値をファイルに保存します"
+
+msgid "Export…"
+msgstr "エクスポート…"
+
+msgid "Import settings"
+msgstr "設定をインポート"
+
+msgid "Replaces the current values"
+msgstr "現在の値を置き換えます"
+
+msgid "Import…"
+msgstr "インポート…"
+
+msgid "Reset to defaults"
+msgstr "デフォルト値に戻す"
+
+msgid "Reset…"
+msgstr "リセット…"
+
+msgid "Settings exported"
+msgstr "設定をエクスポートしました"
+
+msgid "JSON files"
+msgstr "JSON ファイル"
+
+msgid "Settings imported"
+msgstr "設定をインポートしました"
+
+msgid "Reset settings?"
+msgstr "設定をリセットしますか？"
+
+msgid "All values will be set to their defaults."
+msgstr "すべての値がデフォルトに戻ります。"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Defaults restored"
+msgstr "デフォルト値に戻しました"
+
+msgid "The file does not contain valid JSON."
+msgstr "ファイルに有効な JSON が含まれていません。"
+
+msgid "The file does not belong to this extension."
+msgstr "このファイルはこの拡張機能のものではありません。"
+
+msgid "Unknown setting: %s"
+msgstr "不明な設定: %s"
+
+msgid "Invalid value for %s"
+msgstr "%s の値が無効です"

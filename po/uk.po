@@ -1,0 +1,120 @@
+# Ukrainian translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Перетягування"
+
+msgid "Modifier key"
+msgstr "Клавіша-модифікатор"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Перетягувати можна лише тоді, коли цю клавішу натиснуто"
+
+msgid "Appearance"
+msgstr "Вигляд"
+
+msgid "Opacity while dragging"
+msgstr "Непрозорість під час перетягування"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Що менше значення, то прозоріший робочий простір, який перетягують"
+
+msgid "Animation duration"
+msgstr "Тривалість анімації"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Стільки часу робочі простори ковзають на своє місце"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "Overview"
+msgstr "Огляд"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc одразу закриває огляд"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Пропускає перегляд вікон під час закриття сітки застосунків"
+
+msgid "Management"
+msgstr "Керування"
+
+msgid "Export settings"
+msgstr "Експортувати налаштування"
+
+msgid "Save all values to a file"
+msgstr "Зберегти всі значення у файл"
+
+msgid "Export…"
+msgstr "Експортувати…"
+
+msgid "Import settings"
+msgstr "Імпортувати налаштування"
+
+msgid "Replaces the current values"
+msgstr "Замінює поточні значення"
+
+msgid "Import…"
+msgstr "Імпортувати…"
+
+msgid "Reset to defaults"
+msgstr "Відновити типові значення"
+
+msgid "Reset…"
+msgstr "Відновити…"
+
+msgid "Settings exported"
+msgstr "Налаштування експортовано"
+
+msgid "JSON files"
+msgstr "Файли JSON"
+
+msgid "Settings imported"
+msgstr "Налаштування імпортовано"
+
+msgid "Reset settings?"
+msgstr "Відновити налаштування?"
+
+msgid "All values will be set to their defaults."
+msgstr "Усім параметрам буде повернуто типові значення."
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Reset"
+msgstr "Відновити"
+
+msgid "Defaults restored"
+msgstr "Типові значення відновлено"
+
+msgid "The file does not contain valid JSON."
+msgstr "Файл не містить коректного JSON."
+
+msgid "The file does not belong to this extension."
+msgstr "Файл не належить до цього розширення."
+
+msgid "Unknown setting: %s"
+msgstr "Невідомий параметр: %s"
+
+msgid "Invalid value for %s"
+msgstr "Неприпустиме значення для %s"

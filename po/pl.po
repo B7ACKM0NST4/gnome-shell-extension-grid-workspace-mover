@@ -1,0 +1,120 @@
+# Polish translation for "Grid Workspace Mover".
+msgid ""
+msgstr ""
+"Project-Id-Version: grid-workspace-mover\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "Ctrl"
+msgstr "Ctrl"
+
+msgid "Alt"
+msgstr "Alt"
+
+msgid "Shift"
+msgstr "Shift"
+
+msgid "Dragging"
+msgstr "Przeciąganie"
+
+msgid "Modifier key"
+msgstr "Klawisz modyfikujący"
+
+msgid "Dragging only works while this key is held down"
+msgstr "Przeciąganie działa tylko, gdy ten klawisz jest wciśnięty"
+
+msgid "Appearance"
+msgstr "Wygląd"
+
+msgid "Opacity while dragging"
+msgstr "Krycie podczas przeciągania"
+
+msgid "The lower the value, the more transparent the dragged workspace"
+msgstr "Im mniejsza wartość, tym bardziej przezroczysty jest przeciągany obszar roboczy"
+
+msgid "Animation duration"
+msgstr "Czas trwania animacji"
+
+msgid "How long the workspaces take to slide into place"
+msgstr "Tyle trwa przesuwanie obszarów roboczych na miejsce"
+
+msgid "Off"
+msgstr "Wyłączone"
+
+msgid "Overview"
+msgstr "Podgląd"
+
+msgid "Esc closes the overview immediately"
+msgstr "Esc od razu zamyka podgląd"
+
+msgid "Skips the window view when closing the app grid"
+msgstr "Pomija widok okien podczas zamykania siatki programów"
+
+msgid "Management"
+msgstr "Zarządzanie"
+
+msgid "Export settings"
+msgstr "Wyeksportuj ustawienia"
+
+msgid "Save all values to a file"
+msgstr "Zapisz wszystkie wartości w pliku"
+
+msgid "Export…"
+msgstr "Wyeksportuj…"
+
+msgid "Import settings"
+msgstr "Zaimportuj ustawienia"
+
+msgid "Replaces the current values"
+msgstr "Zastępuje obecne wartości"
+
+msgid "Import…"
+msgstr "Zaimportuj…"
+
+msgid "Reset to defaults"
+msgstr "Przywróć wartości domyślne"
+
+msgid "Reset…"
+msgstr "Przywróć…"
+
+msgid "Settings exported"
+msgstr "Wyeksportowano ustawienia"
+
+msgid "JSON files"
+msgstr "Pliki JSON"
+
+msgid "Settings imported"
+msgstr "Zaimportowano ustawienia"
+
+msgid "Reset settings?"
+msgstr "Przywrócić ustawienia?"
+
+msgid "All values will be set to their defaults."
+msgstr "Wszystkie wartości zostaną przywrócone do domyślnych."
+
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgid "Reset"
+msgstr "Przywróć"
+
+msgid "Defaults restored"
+msgstr "Przywrócono wartości domyślne"
+
+msgid "The file does not contain valid JSON."
+msgstr "Plik nie zawiera prawidłowego JSON."
+
+msgid "The file does not belong to this extension."
+msgstr "Plik nie należy do tego rozszerzenia."
+
+msgid "Unknown setting: %s"
+msgstr "Nieznane ustawienie: %s"
+
+msgid "Invalid value for %s"
+msgstr "Nieprawidłowa wartość dla %s"

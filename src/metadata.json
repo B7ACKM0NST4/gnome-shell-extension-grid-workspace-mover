@@ -1,0 +1,9 @@
+{
+  "uuid": "grid-workspace-mover@andi.local",
+  "name": "Grid Workspace Mover",
+  "description": "Move workspaces in the Activities Overview (App Grid) by drag and drop.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.grid-workspace-mover",
+  "version-name": "1.3",
+  "gettext-domain": "grid-workspace-mover"
+}
