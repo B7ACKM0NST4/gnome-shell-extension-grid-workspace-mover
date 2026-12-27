@@ -10,17 +10,11 @@ A GNOME Shell extension that lets you rearrange your workspaces by drag and drop
 
 ## How it works
 
-**1. Open the app grid.** Your workspaces are shown at the top. Here the terminal is on the first one, the calculator on the second and the clock on the third.
+![The calculator workspace is dragged to first place and back again, the terminal workspace makes room each time](screenshots/grid-workspace-mover-demo.gif)
 
-![Three workspaces side by side: terminal, calculator, clock](screenshots/Screenshot_1.png)
-
-**2. Drag a workspace.** Hold the left mouse button and move it. The calculator workspace becomes transparent and follows the pointer to the left.
-
-![The calculator workspace is transparent and being dragged to the left over the terminal workspace](screenshots/Screenshot_2.png)
-
-**3. The others make room.** The terminal workspace has moved to second place. Release the button and the calculator workspace stays in first place.
-
-![New order: calculator, terminal, clock](screenshots/Screenshot_3.png)
+1. **Open the app grid.** Your workspaces are shown at the top.
+2. **Drag a workspace.** Hold the left mouse button and move it. The workspace becomes transparent and follows the pointer.
+3. **The others make room.** Release the button and the workspace stays in its new place.
 
 ## Controls
 

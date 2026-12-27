@@ -10,17 +10,11 @@ GNOME-Extension, mit der du deine Arbeitsflächen direkt in der Aktivitäten-Üb
 
 ## So funktioniert es
 
-**1. App-Raster öffnen.** Oben stehen deine Arbeitsflächen. Hier liegt das Terminal auf der ersten, der Taschenrechner auf der zweiten und die Uhr auf der dritten.
+![Die Fläche mit dem Taschenrechner wird auf den ersten Platz und wieder zurück gezogen, die Fläche mit dem Terminal macht jeweils Platz](screenshots/grid-workspace-mover-demo.gif)
 
-![Drei Arbeitsflächen nebeneinander: Terminal, Taschenrechner, Uhr](screenshots/Screenshot_1.png)
-
-**2. Arbeitsfläche ziehen.** Linke Maustaste gedrückt halten und die Maus bewegen. Die Fläche mit dem Taschenrechner wird durchsichtig und folgt dem Mauszeiger nach links.
-
-![Die Fläche mit dem Taschenrechner ist durchsichtig und wird nach links über die Fläche mit dem Terminal gezogen](screenshots/Screenshot_2.png)
-
-**3. Die anderen machen Platz.** Die Fläche mit dem Terminal ist auf den zweiten Platz gerückt. Nach dem Loslassen bleibt der Taschenrechner auf dem ersten.
-
-![Neue Reihenfolge: Taschenrechner, Terminal, Uhr](screenshots/Screenshot_3.png)
+1. **App-Raster öffnen.** Oben stehen deine Arbeitsflächen.
+2. **Arbeitsfläche ziehen.** Linke Maustaste gedrückt halten und die Maus bewegen. Die Fläche wird durchsichtig und folgt dem Mauszeiger.
+3. **Die anderen machen Platz.** Nach dem Loslassen bleibt die Fläche an ihrem neuen Platz.
 
 ## Bedienung
 
