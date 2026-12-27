@@ -26,5 +26,9 @@
       <default>false</default>
       <summary>Esc closes the app grid immediately, skipping the window view</summary>
     </key>
+    <key name="profiles" type="s">
+      <default>'[]'</default>
+      <summary>Saved profiles as JSON: name and values</summary>
+    </key>
   </schema>
 </schemalist>

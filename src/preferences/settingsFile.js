@@ -2,22 +2,37 @@ import GLib from 'gi://GLib';
 
 import {gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 
+/** Hier liegen die Profile. Kein Wert zum Exportieren, Laden oder Zurücksetzen. */
+export const PROFILES_KEY = 'profiles';
+
+/** Alle aktuellen Einstellungen als {Schlüssel: Wert}, ohne die Profile. */
+export function readCurrentValues(settings) {
+    return Object.fromEntries(listValueKeys(settings)
+        .map(key => [key, settings.get_value(key).unpack()]));
+}
+
 /** Gibt alle Einstellungen als JSON-Text zurück. */
 export function exportSettings(settings) {
-    const values = {};
-    for (const key of settings.settings_schema.list_keys())
-        values[key] = settings.get_value(key).unpack();
-    return `${JSON.stringify({extension: settings.schema_id, settings: values}, null, 2)}\n`;
+    const data = {extension: settings.schema_id, settings: readCurrentValues(settings)};
+    return `${JSON.stringify(data, null, 2)}\n`;
 }
 
 /**
- * Übernimmt Einstellungen aus einem JSON-Text. Erst wenn alle Werte gültig
- * sind, wird etwas geändert, damit kein halber Import entsteht.
+ * Übernimmt Einstellungen aus einem JSON-Text.
  *
  * @throws {Error} mit einer Meldung, die man direkt anzeigen kann
  */
 export function importSettings(settings, text) {
-    const values = readValues(settings, text);
+    applyValues(settings, readValues(settings, text));
+}
+
+/**
+ * Setzt mehrere Einstellungen. Erst wenn alle Werte gültig sind, wird etwas
+ * geändert, damit kein halber Stand entsteht.
+ *
+ * @throws {Error} mit einer Meldung, die man direkt anzeigen kann
+ */
+export function applyValues(settings, values) {
     const variants = Object.entries(values).map(
         ([key, value]) => [key, toVariant(settings.settings_schema, key, value)]);
     for (const [key, variant] of variants)
@@ -25,8 +40,12 @@ export function importSettings(settings, text) {
 }
 
 export function resetSettings(settings) {
-    for (const key of settings.settings_schema.list_keys())
+    for (const key of listValueKeys(settings))
         settings.reset(key);
+}
+
+function listValueKeys(settings) {
+    return settings.settings_schema.list_keys().filter(key => key !== PROFILES_KEY);
 }
 
 function readValues(settings, text) {
@@ -46,7 +65,7 @@ function isPlainObject(value) {
 }
 
 function toVariant(schema, key, value) {
-    if (!schema.has_key(key))
+    if (key === PROFILES_KEY || !schema.has_key(key))
         throw new Error(_('Unknown setting: %s').replace('%s', key));
 
     const schemaKey = schema.get_key(key);

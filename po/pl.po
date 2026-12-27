@@ -2,11 +2,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: grid-workspace-mover\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 22:08+0100\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
 
 msgid "None"
 msgstr "Brak"
@@ -19,6 +22,9 @@ msgstr "Alt"
 
 msgid "Shift"
 msgstr "Shift"
+
+msgid "Settings"
+msgstr "Ustawienia"
 
 msgid "Dragging"
 msgstr "Przeciąganie"
@@ -36,7 +42,9 @@ msgid "Opacity while dragging"
 msgstr "Krycie podczas przeciągania"
 
 msgid "The lower the value, the more transparent the dragged workspace"
-msgstr "Im mniejsza wartość, tym bardziej przezroczysty jest przeciągany obszar roboczy"
+msgstr ""
+"Im mniejsza wartość, tym bardziej przezroczysty jest przeciągany obszar "
+"roboczy"
 
 msgid "Animation duration"
 msgstr "Czas trwania animacji"
@@ -107,14 +115,89 @@ msgstr "Przywróć"
 msgid "Defaults restored"
 msgstr "Przywrócono wartości domyślne"
 
+msgid "Info"
+msgstr "Informacje"
+
+#, javascript-format
+msgid "Version %s"
+msgstr "Wersja %s"
+
+msgid "Developer"
+msgstr "Programista"
+
+msgid "Compatible extensions"
+msgstr "Zgodne rozszerzenia"
+
+msgid "Workspaces can also be moved in this start menu. It is optional."
+msgstr ""
+"Obszary robocze można przenosić także w tym menu startowym. Jest ono "
+"opcjonalne."
+
+msgid "Saved profiles"
+msgstr "Zapisane profile"
+
+msgid ""
+"A profile stores all settings under a name. Loading it replaces the current "
+"values."
+msgstr ""
+"Profil zapisuje wszystkie ustawienia pod wybraną nazwą. Wczytanie go "
+"zastępuje bieżące wartości."
+
+msgid "Save as…"
+msgstr "Zapisz jako…"
+
+msgid "Active"
+msgstr "Aktywny"
+
+msgid "No profiles saved yet"
+msgstr "Brak zapisanych profili"
+
+msgid "Profiles"
+msgstr "Profile"
+
+msgid "Load"
+msgstr "Wczytaj"
+
+#, javascript-format
+msgid "Profile “%s” loaded"
+msgstr "Wczytano profil „%s”"
+
+msgid "Delete"
+msgstr "Usuń"
+
+msgid "Profile name"
+msgstr "Nazwa profilu"
+
+msgid "A profile with this name already exists and will be replaced."
+msgstr "Profil o tej nazwie już istnieje i zostanie zastąpiony."
+
+msgid "Save current settings as a profile"
+msgstr "Zapisz bieżące ustawienia jako profil"
+
+msgid "Save"
+msgstr "Zapisz"
+
+#, javascript-format
+msgid "Profile “%s” saved"
+msgstr "Zapisano profil „%s”"
+
+#, javascript-format
+msgid "Delete profile “%s”?"
+msgstr "Usunąć profil „%s”?"
+
+msgid "The current settings stay unchanged."
+msgstr "Bieżące ustawienia pozostaną bez zmian."
+
 msgid "The file does not contain valid JSON."
 msgstr "Plik nie zawiera prawidłowego JSON."
 
 msgid "The file does not belong to this extension."
 msgstr "Plik nie należy do tego rozszerzenia."
 
+#, javascript-format
 msgid "Unknown setting: %s"
 msgstr "Nieznane ustawienie: %s"
 
+#, javascript-format
 msgid "Invalid value for %s"
 msgstr "Nieprawidłowa wartość dla %s"

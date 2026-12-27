@@ -5,8 +5,11 @@ import Gtk from 'gi://Gtk';
 
 import {ExtensionPreferences, gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 
+import {createInfoPage} from './preferences/infoPage.js';
+import {createProfilesPage} from './preferences/profilesPage.js';
 import {ScaleRow} from './preferences/scaleRow.js';
 import {exportSettings, importSettings, resetSettings} from './preferences/settingsFile.js';
+import {createButtonRow, showToast} from './preferences/widgets.js';
 
 Gio._promisify(Gtk.FileDialog.prototype, 'open', 'open_finish');
 Gio._promisify(Gtk.FileDialog.prototype, 'save', 'save_finish');
@@ -30,13 +33,19 @@ export default class GridWorkspaceMoverPreferences extends ExtensionPreferences 
 
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
-        const page = new Adw.PreferencesPage();
-        page.add(createDragGroup(settings));
-        page.add(createLookGroup(settings));
-        page.add(createOverviewGroup(settings));
-        page.add(createManagementGroup(window, settings));
-        window.add(page);
+        window.add(createSettingsPage(window, settings));
+        window.add(createProfilesPage(window, settings));
+        window.add(createInfoPage(window, this));
     }
+}
+
+function createSettingsPage(window, settings) {
+    const page = new Adw.PreferencesPage({title: _('Settings'), icon_name: 'preferences-system-symbolic'});
+    page.add(createDragGroup(settings));
+    page.add(createLookGroup(settings));
+    page.add(createOverviewGroup(settings));
+    page.add(createManagementGroup(window, settings));
+    return page;
 }
 
 function createDragGroup(settings) {
@@ -119,17 +128,6 @@ function createManagementGroup(window, settings) {
     return group;
 }
 
-function createButtonRow({title, subtitle = '', label, cssClass, onClicked}) {
-    const button = new Gtk.Button({label, valign: Gtk.Align.CENTER});
-    if (cssClass)
-        button.add_css_class(cssClass);
-    button.connect('clicked', onClicked);
-
-    const row = new Adw.ActionRow({title, subtitle, activatable_widget: button});
-    row.add_suffix(button);
-    return row;
-}
-
 /** Zeigt das Ergebnis als Toast; ein abgebrochener Dateidialog ist kein Fehler. */
 async function runFileAction(window, action) {
     try {
@@ -144,16 +142,6 @@ function isDialogClosed(error) {
     return error instanceof GLib.Error &&
         (error.matches(Gtk.DialogError, Gtk.DialogError.DISMISSED) ||
          error.matches(Gtk.DialogError, Gtk.DialogError.CANCELLED));
-}
-
-function showToast(window, title) {
-    window.add_toast(new Adw.Toast({
-        title,
-        // Meldungen können Text aus der Datei enthalten, der kein Markup sein soll.
-        use_markup: false,
-        // Sonst stünde nach einem Fehler noch die alte Erfolgsmeldung da.
-        priority: Adw.ToastPriority.HIGH,
-    }));
 }
 
 async function exportToFile(window, settings) {

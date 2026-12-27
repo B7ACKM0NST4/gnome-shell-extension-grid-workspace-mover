@@ -2,6 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: grid-workspace-mover\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 22:08+0100\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,6 +21,9 @@ msgstr "Alt"
 
 msgid "Shift"
 msgstr "Shift"
+
+msgid "Settings"
+msgstr "Ayarlar"
 
 msgid "Dragging"
 msgstr "Sürükleme"
@@ -107,14 +112,87 @@ msgstr "Sıfırla"
 msgid "Defaults restored"
 msgstr "Varsayılanlar geri yüklendi"
 
+msgid "Info"
+msgstr "Bilgi"
+
+#, javascript-format
+msgid "Version %s"
+msgstr "Sürüm %s"
+
+msgid "Developer"
+msgstr "Geliştirici"
+
+msgid "Compatible extensions"
+msgstr "Uyumlu uzantılar"
+
+msgid "Workspaces can also be moved in this start menu. It is optional."
+msgstr "Çalışma alanları bu başlat menüsünde de taşınabilir. İsteğe bağlıdır."
+
+msgid "Saved profiles"
+msgstr "Kayıtlı profiller"
+
+msgid ""
+"A profile stores all settings under a name. Loading it replaces the current "
+"values."
+msgstr ""
+"Profil, tüm ayarları bir ad altında saklar. Yüklendiğinde geçerli değerlerin "
+"yerini alır."
+
+msgid "Save as…"
+msgstr "Farklı kaydet…"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "No profiles saved yet"
+msgstr "Henüz kayıtlı profil yok"
+
+msgid "Profiles"
+msgstr "Profiller"
+
+msgid "Load"
+msgstr "Yükle"
+
+#, javascript-format
+msgid "Profile “%s” loaded"
+msgstr "“%s” profili yüklendi"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Profile name"
+msgstr "Profil adı"
+
+msgid "A profile with this name already exists and will be replaced."
+msgstr "Bu adda bir profil zaten var ve değiştirilecek."
+
+msgid "Save current settings as a profile"
+msgstr "Geçerli ayarları profil olarak kaydet"
+
+msgid "Save"
+msgstr "Kaydet"
+
+#, javascript-format
+msgid "Profile “%s” saved"
+msgstr "“%s” profili kaydedildi"
+
+#, javascript-format
+msgid "Delete profile “%s”?"
+msgstr "“%s” profili silinsin mi?"
+
+msgid "The current settings stay unchanged."
+msgstr "Geçerli ayarlar değişmez."
+
 msgid "The file does not contain valid JSON."
 msgstr "Dosya geçerli JSON içermiyor."
 
 msgid "The file does not belong to this extension."
 msgstr "Dosya bu uzantıya ait değil."
 
+#, javascript-format
 msgid "Unknown setting: %s"
 msgstr "Bilinmeyen ayar: %s"
 
+#, javascript-format
 msgid "Invalid value for %s"
 msgstr "%s için geçersiz değer"

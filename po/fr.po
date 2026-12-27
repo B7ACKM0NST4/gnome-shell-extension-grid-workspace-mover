@@ -2,6 +2,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: grid-workspace-mover\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 22:08+0100\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,6 +22,9 @@ msgstr "Alt"
 msgid "Shift"
 msgstr "Maj"
 
+msgid "Settings"
+msgstr "Paramètres"
+
 msgid "Dragging"
 msgstr "Glisser"
 
@@ -36,7 +41,8 @@ msgid "Opacity while dragging"
 msgstr "Opacité pendant le glisser"
 
 msgid "The lower the value, the more transparent the dragged workspace"
-msgstr "Plus la valeur est basse, plus l’espace de travail glissé est transparent"
+msgstr ""
+"Plus la valeur est basse, plus l’espace de travail glissé est transparent"
 
 msgid "Animation duration"
 msgstr "Durée de l’animation"
@@ -54,7 +60,8 @@ msgid "Esc closes the overview immediately"
 msgstr "Échap ferme immédiatement la vue d’ensemble"
 
 msgid "Skips the window view when closing the app grid"
-msgstr "Ignore la vue des fenêtres lors de la fermeture de la grille d’applications"
+msgstr ""
+"Ignore la vue des fenêtres lors de la fermeture de la grille d’applications"
 
 msgid "Management"
 msgstr "Gestion"
@@ -107,14 +114,89 @@ msgstr "Réinitialiser"
 msgid "Defaults restored"
 msgstr "Valeurs par défaut rétablies"
 
+msgid "Info"
+msgstr "Infos"
+
+#, javascript-format
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Developer"
+msgstr "Développeur"
+
+msgid "Compatible extensions"
+msgstr "Extensions compatibles"
+
+msgid "Workspaces can also be moved in this start menu. It is optional."
+msgstr ""
+"Les espaces de travail peuvent aussi être déplacés dans ce menu de "
+"démarrage. Il est facultatif."
+
+msgid "Saved profiles"
+msgstr "Profils enregistrés"
+
+msgid ""
+"A profile stores all settings under a name. Loading it replaces the current "
+"values."
+msgstr ""
+"Un profil enregistre tous les paramètres sous un nom. Son chargement "
+"remplace les valeurs actuelles."
+
+msgid "Save as…"
+msgstr "Enregistrer sous…"
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "No profiles saved yet"
+msgstr "Aucun profil enregistré"
+
+msgid "Profiles"
+msgstr "Profils"
+
+msgid "Load"
+msgstr "Charger"
+
+#, javascript-format
+msgid "Profile “%s” loaded"
+msgstr "Profil « %s » chargé"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Profile name"
+msgstr "Nom du profil"
+
+msgid "A profile with this name already exists and will be replaced."
+msgstr "Un profil portant ce nom existe déjà et sera remplacé."
+
+msgid "Save current settings as a profile"
+msgstr "Enregistrer les paramètres actuels comme profil"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+#, javascript-format
+msgid "Profile “%s” saved"
+msgstr "Profil « %s » enregistré"
+
+#, javascript-format
+msgid "Delete profile “%s”?"
+msgstr "Supprimer le profil « %s » ?"
+
+msgid "The current settings stay unchanged."
+msgstr "Les paramètres actuels restent inchangés."
+
 msgid "The file does not contain valid JSON."
 msgstr "Le fichier ne contient pas de JSON valide."
 
 msgid "The file does not belong to this extension."
 msgstr "Le fichier n’appartient pas à cette extension."
 
+#, javascript-format
 msgid "Unknown setting: %s"
 msgstr "Paramètre inconnu : %s"
 
+#, javascript-format
 msgid "Invalid value for %s"
 msgstr "Valeur non valide pour %s"
