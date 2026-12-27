@@ -19,9 +19,10 @@ A GNOME Shell extension that lets you rearrange your workspaces by drag and drop
 ## Controls
 
 - **Drag:** hold the left mouse button on a workspace, move it left or right, and release.
+- **Move a single program:** hold `Alt` and drag a window to another workspace. The key can be changed or turned off in the settings.
 - **Cancel:** press `Esc` while dragging.
 - **Click:** works as usual and switches to the workspace or window.
-- **Launch Deck (optional):** if the separate "Launch Deck" start menu is enabled, workspaces can be moved there too, including by their name plate. If no modifier key is set, dragging with Ctrl held down moves single windows instead.
+- **Launch Deck (optional):** if the separate "Launch Deck" start menu is enabled, workspaces can be moved there too, including by their name plate. Single windows are dragged with the same key as in the app grid (default: `Alt`). If no modifier key is set, `Ctrl` works as well. The roles can be swapped in the Launch Deck settings.
 
 ## Project structure
 
@@ -84,6 +85,7 @@ The window has three tabs. Changes take effect immediately.
 ### Settings
 
 - **Modifier key:** only drag while a key is held down (Ctrl, Alt or Shift)
+- **Move single programs:** key for dragging a single window in the app grid and in Launch Deck (default: Alt, can be turned off). If both keys are the same, it moves the workspace, and windows are dragged without a key.
 - **Opacity while dragging** and **animation duration**
 - **Esc closes the overview immediately:** skips the window view (default: off)
 - **Export, import** (JSON file) and **reset**; saved profiles are not affected

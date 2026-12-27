@@ -3,15 +3,12 @@ msgid ""
 msgstr ""
 "Project-Id-Version: grid-workspace-mover\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 22:08+0100\n"
+"POT-Creation-Date: 2026-12-27 14:33+0100\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-
-msgid "None"
-msgstr "Keine"
 
 msgid "Ctrl"
 msgstr "Strg"
@@ -34,6 +31,18 @@ msgstr "Zusatztaste"
 msgid "Dragging only works while this key is held down"
 msgstr "Ziehen geht nur, solange diese Taste gedrückt ist"
 
+msgid "None"
+msgstr "Keine"
+
+msgid "Move single programs"
+msgstr "Einzelne Programme verschieben"
+
+msgid "Hold this key to drag a program to another workspace"
+msgstr "Mit dieser Taste ein Programm auf eine andere Arbeitsfläche ziehen"
+
+msgid "Off"
+msgstr "Aus"
+
 msgid "Appearance"
 msgstr "Aussehen"
 
@@ -48,9 +57,6 @@ msgstr "Animationsdauer"
 
 msgid "How long the workspaces take to slide into place"
 msgstr "So lange gleiten die Arbeitsflächen an ihren Platz"
-
-msgid "Off"
-msgstr "Aus"
 
 msgid "Overview"
 msgstr "Übersicht"

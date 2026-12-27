@@ -32,8 +32,9 @@ export function deleteProfile(settings, name) {
 
 /** Entsprechen die aktuellen Werte diesem Profil? */
 export function isActive(settings, profile) {
-    return Object.entries(readCurrentValues(settings))
-        .every(([key, value]) => profile.values[key] === value);
+    // Vom Profil ausgehen: Älteren Profilen fehlen später dazugekommene Einstellungen.
+    const current = readCurrentValues(settings);
+    return Object.entries(profile.values).every(([key, value]) => current[key] === value);
 }
 
 function storeProfiles(settings, profiles) {

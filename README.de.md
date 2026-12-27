@@ -19,9 +19,10 @@ GNOME-Extension, mit der du deine Arbeitsflächen direkt in der Aktivitäten-Üb
 ## Bedienung
 
 - **Ziehen:** Arbeitsfläche mit der linken Maustaste nach links oder rechts ziehen und loslassen.
+- **Einzelnes Programm verschieben:** `Alt` gedrückt halten und ein Fenster auf eine andere Arbeitsfläche ziehen. Die Taste lässt sich in den Einstellungen ändern oder abschalten.
 - **Abbrechen:** während des Ziehens `Esc` drücken.
 - **Klicken:** funktioniert wie gewohnt und wechselt zur Arbeitsfläche oder zum Fenster.
-- **Launch Deck (optional):** Ist das eigenständige Startmenü „Launch Deck“ eingeschaltet, lassen sich die Arbeitsflächen auch dort verschieben, auch am Namensschild. Ohne eingestellte Zusatztaste zieht man mit gedrückter Strg-Taste stattdessen einzelne Fenster.
+- **Launch Deck (optional):** Ist das eigenständige Startmenü „Launch Deck“ eingeschaltet, lassen sich die Arbeitsflächen auch dort verschieben, auch am Namensschild. Einzelne Fenster zieht man dort mit derselben Taste wie im App-Raster (Standard: `Alt`). Ohne eingestellte Zusatztaste geht es zusätzlich mit `Strg`. In den Einstellungen von Launch Deck lassen sich die Rollen vertauschen.
 
 Der Aufbau des Projekts steht in der [englischen Fassung](README.md#project-structure).
 
@@ -55,6 +56,7 @@ Das Fenster hat drei Tabs. Änderungen gelten sofort.
 ### Einstellungen
 
 - **Zusatztaste:** Ziehen nur mit gedrückter Taste (Strg, Alt oder Umschalt)
+- **Einzelne Programme verschieben:** Taste zum Ziehen eines einzelnen Fensters im App-Raster und im Launch Deck (Standard: Alt, abschaltbar). Sind beide Tasten gleich, verschiebt sie die Arbeitsfläche, und Fenster zieht man ohne Taste.
 - **Deckkraft beim Ziehen** und **Animationsdauer**
 - **Esc schließt die Übersicht sofort:** ohne Umweg über die Fensteransicht (Standard: aus)
 - **Exportieren, Importieren** (JSON-Datei) und **Zurücksetzen**; gespeicherte Profile bleiben dabei unverändert

@@ -4,7 +4,7 @@
   "description": "Move workspaces in the Activities Overview (App Grid) by drag and drop. Also compatible with the Launch Deck start menu. Available in English, German, French, Spanish, Italian, Dutch, Polish, Portuguese (Brazil), Ukrainian, Turkish, Czech, Swedish, Japanese and Chinese (simplified).",
   "shell-version": ["46"],
   "settings-schema": "org.gnome.shell.extensions.grid-workspace-mover",
-  "version-name": "1.4",
+  "version-name": "1.5",
   "url": "https://github.com/B7ACKM0NST4/gnome-shell-extension-grid-workspace-mover",
   "gettext-domain": "grid-workspace-mover"
 }

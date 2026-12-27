@@ -5,7 +5,7 @@ import St from 'gi://St';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {ControlsState} from 'resource:///org/gnome/shell/ui/overviewControls.js';
 
-import {isModifierPressed} from './dragModifier.js';
+import {isModifierPressed, isWindowModifierPressed} from './dragModifier.js';
 
 const FULL_OPACITY = 255;
 
@@ -70,7 +70,14 @@ export class WorkspaceDrag {
         return event.get_button() === Clutter.BUTTON_PRIMARY &&
             isModifierPressed(this._settings, event) &&
             this._view._overviewAdjustment.value === ControlsState.APP_GRID &&
-            this._view._workspaces.length > 1;
+            this._view._workspaces.length > 1 &&
+            !this._isWindowDrag(event);
+    }
+
+    /** Dann bleibt der Klick bei GNOME, das Fenster selbst ziehen kann. */
+    _isWindowDrag(event) {
+        return isWindowModifierPressed(this._settings, event) &&
+            this._findWindowPreview(event) !== null;
     }
 
     _onPress(event) {

@@ -2,7 +2,7 @@ import Clutter from 'gi://Clutter';
 import Meta from 'gi://Meta';
 import St from 'gi://St';
 
-import {isModifierPressed, modifierMask} from '../overview/dragModifier.js';
+import {isModifierPressed, isSwappedModifierPressed, isWindowModifierPressed, modifierMask} from '../overview/dragModifier.js';
 
 // Ab 8 Pixeln beginnt Launch Deck selbst zu ziehen, diese Extension muss vorher zugreifen.
 const MAX_THRESHOLD = 8;
@@ -66,10 +66,27 @@ export class LaunchDeckDrag {
     _canStart(event) {
         if (event.get_button() !== Clutter.BUTTON_PRIMARY || !this._deck.opened || this._deck.busy)
             return false;
-        // Ohne Zusatztaste bleibt Strg frei, um im Launch Deck einzelne Fenster zu ziehen.
-        const wantsWindow = modifierMask(this._settings) === 0 &&
+        if (this._deck.plates.length < 2)
+            return false;
+        // Im Launch Deck einstellbar: Ziehen ohne Taste gehört den Fenstern. Ältere Fassungen kennen das nicht.
+        if (this._deck.windowsFirst)
+            return isSwappedModifierPressed(this._settings, event);
+        return isModifierPressed(this._settings, event) && !this._isWindowDrag(event);
+    }
+
+    /** Dann bleibt der Klick bei Launch Deck, das Fenster selbst ziehen kann. */
+    _isWindowDrag(event) {
+        // Ohne Zusatztaste ging das hier schon immer mit Strg, das bleibt neben der einstellbaren Taste.
+        const isCtrlDrag = modifierMask(this._settings) === 0 &&
             (event.get_state() & Clutter.ModifierType.CONTROL_MASK) !== 0;
-        return !wantsWindow && isModifierPressed(this._settings, event) && this._deck.plates.length > 1;
+        return isCtrlDrag || (isWindowModifierPressed(this._settings, event) && this._isOnWindow(event));
+    }
+
+    _isOnWindow(event) {
+        let actor = global.stage.get_event_actor(event);
+        while (actor && actor !== this._actor && !actor.window)
+            actor = actor.get_parent();
+        return !!actor?.window;
     }
 
     _readPress(event) {

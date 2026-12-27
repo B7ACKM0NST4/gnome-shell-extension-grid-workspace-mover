@@ -18,8 +18,8 @@ const EXPORT_FILE_NAME = 'GNOME-Extension-Grid-Workspace-Mover.json';
 
 // Reihenfolge wie in der Aufzählung im Schema. Eine Funktion statt einer
 // Konstante, weil die Übersetzung erst beim Öffnen des Fensters geladen ist.
-function getModifierLabels() {
-    return [_('None'), _('Ctrl'), _('Alt'), _('Shift')];
+function getModifierLabels(noneLabel) {
+    return [noneLabel, _('Ctrl'), _('Alt'), _('Shift')];
 }
 
 export default class GridWorkspaceMoverPreferences extends ExtensionPreferences {
@@ -50,24 +50,35 @@ function createSettingsPage(window, settings) {
 
 function createDragGroup(settings) {
     const group = new Adw.PreferencesGroup({title: _('Dragging')});
-    group.add(createModifierRow(settings));
+    group.add(createModifierRow(settings, {
+        key: 'drag-modifier',
+        title: _('Modifier key'),
+        subtitle: _('Dragging only works while this key is held down'),
+        noneLabel: _('None'),
+    }));
+    group.add(createModifierRow(settings, {
+        key: 'window-drag-modifier',
+        title: _('Move single programs'),
+        subtitle: _('Hold this key to drag a program to another workspace'),
+        noneLabel: _('Off'),
+    }));
     return group;
 }
 
-function createModifierRow(settings) {
+function createModifierRow(settings, {key, title, subtitle, noneLabel}) {
     const row = new Adw.ComboRow({
-        title: _('Modifier key'),
-        subtitle: _('Dragging only works while this key is held down'),
-        model: Gtk.StringList.new(getModifierLabels()),
-        selected: settings.get_enum('drag-modifier'),
+        title,
+        subtitle,
+        model: Gtk.StringList.new(getModifierLabels(noneLabel)),
+        selected: settings.get_enum(key),
     });
     row.connect('notify::selected', () => {
-        if (row.selected !== settings.get_enum('drag-modifier'))
-            settings.set_enum('drag-modifier', row.selected);
+        if (row.selected !== settings.get_enum(key))
+            settings.set_enum(key, row.selected);
     });
     // Auch Import und Zurücksetzen sollen sofort in der Liste erscheinen.
-    settings.connect('changed::drag-modifier', () => {
-        row.selected = settings.get_enum('drag-modifier');
+    settings.connect(`changed::${key}`, () => {
+        row.selected = settings.get_enum(key);
     });
     return row;
 }
